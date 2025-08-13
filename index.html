@@ -1,0 +1,193 @@
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Menu and Groups - Enlarged WhatsApp Group Profile Pictures
+  </title>
+  <script src="https://cdn.tailwindcss.com">
+  </script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
+  <style>
+   body {
+    font-family: 'Inter', sans-serif;
+    background-color: #000000;
+    color: #e0e0e0;
+  }
+   /* Custom RGB border animation */
+   .rgb-border {
+    border-width: 3px !important;
+    border-style: solid !important;
+    border-image-slice: 1;
+    border-image-source: linear-gradient(45deg, red, green, blue, red);
+    animation: rgb-border-anim 3s linear infinite;
+  }
+   @keyframes rgb-border-anim {
+    0% {
+      border-image-source: linear-gradient(45deg, red, green, blue, red);
+    }
+    50% {
+      border-image-source: linear-gradient(135deg, blue, red, green, blue);
+    }
+    100% {
+      border-image-source: linear-gradient(45deg, red, green, blue, red);
+    }
+   }
+   a, a:hover, a:focus {
+    color: inherit;
+    text-decoration: none;
+   }
+  </style>
+ </head>
+ <body class="min-h-screen flex flex-col">
+  <header class="bg-black bg-opacity-90 shadow-lg sticky top-0 z-30 backdrop-blur-sm border-b border-gray-800">
+   <div class="container mx-auto max-w-2xl px-4 py-3 flex items-center justify-between">
+    <div class="flex items-center space-x-2">
+     <button aria-label="Toggle menu" class="md:hidden focus:outline-none text-indigo-400 hover:text-indigo-200 transition" id="menu-btn">
+      <i class="fas fa-bars text-xl">
+      </i>
+     </button>
+     <h1 class="text-xl font-extrabold text-indigo-400 select-none">
+      My App
+     </h1>
+    </div>
+    <nav class="hidden md:flex space-x-6 text-indigo-400 font-semibold text-xs">
+     <a class="hover:text-indigo-200 transition" href="#">
+      Home
+     </a>
+     <a class="hover:text-indigo-200 transition" href="#">
+      About
+     </a>
+     <a class="hover:text-indigo-200 transition" href="#">
+      Services
+     </a>
+     <a class="hover:text-indigo-200 transition" href="#">
+      Contact
+     </a>
+    </nav>
+   </div>
+   <nav class="hidden md:hidden bg-black bg-opacity-90 border-t border-gray-800 max-w-2xl mx-auto backdrop-blur-sm" id="mobile-menu">
+    <a class="block px-4 py-2 border-b border-gray-800 text-indigo-400 font-semibold text-xs hover:bg-indigo-900 hover:bg-opacity-30 transition" href="#">
+     Home
+    </a>
+    <a class="block px-4 py-2 border-b border-gray-800 text-indigo-400 font-semibold text-xs hover:bg-indigo-900 hover:bg-opacity-30 transition" href="#">
+     About
+    </a>
+    <a class="block px-4 py-2 border-b border-gray-800 text-indigo-400 font-semibold text-xs hover:bg-indigo-900 hover:bg-opacity-30 transition" href="#">
+     Services
+    </a>
+    <a class="block px-4 py-2 text-indigo-400 font-semibold text-xs hover:bg-indigo-900 hover:bg-opacity-30 transition" href="#">
+     Contact
+    </a>
+   </nav>
+  </header>
+  <main class="container mx-auto max-w-2xl px-4 py-8 space-y-10 bg-black bg-opacity-80 rounded-xl shadow-lg backdrop-blur-sm border border-gray-700">
+   <section>
+    <h2 class="text-2xl font-extrabold text-indigo-400 mb-5 border-b-4 border-indigo-600 inline-block pb-1">
+     Admin WhatsApp
+    </h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+     <a class="group rgb-border rounded-xl p-4 flex items-center space-x-3 hover:shadow-lg transition bg-black bg-opacity-70" href="https://wa.me/6285366010255" rel="noopener noreferrer" target="_blank">
+      <img alt="Portrait of WhatsApp Admin 1, a professional middle-aged person with a friendly smile, wearing a green shirt" class="w-12 h-12 rounded-full object-cover border-2 border-transparent group-hover:border-transparent transition" src="https://files.catbox.moe/8y4ycb.jpg?text=WA+Admin+1"/>
+      <div>
+       <h3 class="text-lg font-semibold text-indigo-300 group-hover:text-indigo-100 transition">
+        Admin Satria 1
+       </h3>
+       <p class="text-green-500 font-medium mt-0.5 text-xs">
+        Contact Admin WhatsApp
+       </p>
+      </div>
+      <i class="fab fa-whatsapp text-green-500 text-xl ml-auto group-hover:text-green-400 transition">
+      </i>
+     </a>
+     <a class="group rgb-border rounded-xl p-4 flex items-center space-x-3 hover:shadow-lg transition bg-black bg-opacity-70" href="https://wa.me/6282123748535" rel="noopener noreferrer" target="_blank">
+      <img alt="Portrait of WhatsApp Admin 2, a young professional person with short hair and glasses, wearing a green shirt" class="w-12 h-12 rounded-full object-cover border-2 border-transparent group-hover:border-transparent transition" src="https://files.catbox.moe/e9mz74.webp?text=WA+Admin+2"/>
+      <div>
+       <h3 class="text-lg font-semibold text-indigo-300 group-hover:text-indigo-100 transition">
+        Admin Satria 2
+       </h3>
+       <p class="text-green-500 font-medium mt-0.5 text-xs">
+        Contact Admin WhatsApp
+       </p>
+      </div>
+      <i class="fab fa-whatsapp text-green-500 text-xl ml-auto group-hover:text-green-400 transition">
+      </i>
+     </a>
+    </div>
+   </section>
+   <section>
+    <h2 class="text-2xl font-extrabold text-indigo-400 mb-5 border-b-4 border-indigo-600 inline-block pb-1">
+     All WhatsApp
+    </h2>
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+     <a class="group rgb-border rounded-xl p-4 flex flex-col items-center text-center hover:shadow-lg transition bg-black bg-opacity-70" href="https://chat.whatsapp.com/GITOe7lPQj5Eut5sbIPFf5?mode=ac_t" rel="noopener noreferrer" target="_blank">
+      <img alt="WhatsApp group icon with green chat bubbles and group of people silhouettes" class="w-20 h-20 mb-3 rounded-full object-cover border-0 group-hover:border-0 transition" src="https://files.catbox.moe/e9mz74.webp?text=WA+Group+1"/>
+      <h3 class="text-base font-semibold text-indigo-300 group-hover:text-indigo-100 transition mb-1">
+       LADANG JASTEB SATRIA
+      </h3>
+      <span class="inline-block px-3 py-1 bg-green-600 text-white rounded-full font-semibold text-xs cursor-pointer group-hover:bg-green-700 transition">
+       Join
+      </span>
+     </a>
+     <a class="group rgb-border rounded-xl p-4 flex flex-col items-center text-center hover:shadow-lg transition bg-black bg-opacity-70" href="https://chat.whatsapp.com/BsB8JnyzuM40Wfcc9MOouv?mode=ac_t" rel="noopener noreferrer" target="_blank">
+      <img alt="WhatsApp group icon with green chat bubbles and group of people silhouettes" class="w-20 h-20 mb-3 rounded-full object-cover border-0 group-hover:border-0 transition" src="https://files.catbox.moe/e9mz74.webp?text=WA+Group+2"/>
+      <h3 class="text-base font-semibold text-indigo-300 group-hover:text-indigo-100 transition mb-1">
+       PORTAL CREATE WEBP
+      </h3>
+      <span class="inline-block px-3 py-1 bg-green-600 text-white rounded-full font-semibold text-xs cursor-pointer group-hover:bg-green-700 transition">
+       Join
+      </span>
+     </a>
+     <a class="group rgb-border rounded-xl p-4 flex flex-col items-center text-center hover:shadow-lg transition bg-black bg-opacity-70" href="https://whatsapp.com/channel/0029Vb5m8AJ7z4kZNFexDe3l" rel="noopener noreferrer" target="_blank">
+      <img alt="WhatsApp group icon with green chat bubbles and group of people silhouettes" class="w-20 h-20 mb-3 rounded-full object-cover border-0 group-hover:border-0 transition" src="https://files.catbox.moe/e9mz74.webp?text=WA+Group+3"/>
+      <h3 class="text-base font-semibold text-indigo-300 group-hover:text-indigo-100 transition mb-1">
+       ALL INFO SATRIA
+      </h3>
+      <span class="inline-block px-3 py-1 bg-green-600 text-white rounded-full font-semibold text-xs cursor-pointer group-hover:bg-green-700 transition">
+       Join
+      </span>
+     </a>
+    </div>
+   </section>
+   <section>
+    <h2 class="text-2xl font-extrabold text-indigo-400 mb-5 border-b-4 border-indigo-600 inline-block pb-1">
+     Testimoni Satria
+    </h2>
+    <a class="group rgb-border rounded-xl p-5 max-w-xs mx-auto flex flex-col items-center text-center hover:shadow-lg transition bg-black bg-opacity-70" href="https://whatsapp.com/channel/0029VbAz5ms4tRrvyu8rmE1x" rel="noopener noreferrer" target="_blank">
+     <img alt="WhatsApp testimonial group icon with green chat bubbles and star ratings" class="w-14 h-14 mb-3 rounded-full object-cover border-0 group-hover:border-0 transition" src="https://files.catbox.moe/e9mz74.webp?text=Testimoni+WA"/>
+     <h3 class="text-xl font-semibold text-indigo-300 group-hover:text-indigo-100 transition mb-2">
+      Saluran Whatsapp
+     </h3>
+     <span class="inline-block px-5 py-2 bg-green-600 text-white rounded-full font-semibold text-sm cursor-pointer group-hover:bg-green-700 transition">
+      Join Testimoni
+     </span>
+    </a>
+   </section>
+   <section>
+    <div class="flex justify-center space-x-8">
+     <a aria-label="YouTube channel link" class="group rgb-border rounded-full w-10 h-10 flex flex-col items-center justify-center text-indigo-400 hover:text-red-600 transition shadow-md bg-black bg-opacity-70" href="https://www.youtube.com/@Satria07Reall" rel="noopener noreferrer" target="_blank">
+      <i class="fab fa-youtube text-2xl">
+      </i>
+     </a>
+     <a aria-label="TikTok profile link" class="group rgb-border rounded-full w-10 h-10 flex flex-col items-center justify-center text-indigo-400 hover:text-black transition cursor-not-allowed opacity-60 shadow-md bg-black bg-opacity-70" href="#">
+      <i class="fab fa-tiktok text-2xl">
+      </i>
+     </a>
+     <a aria-label="Instagram profile link" class="group rgb-border rounded-full w-10 h-10 flex flex-col items-center justify-center text-indigo-400 hover:text-pink-600 transition shadow-md bg-black bg-opacity-70" href="https://www.instagram.com/satria07_real?igsh=ZTRza2k3bGg4OWU5" rel="noopener noreferrer" target="_blank">
+      <i class="fab fa-instagram text-2xl">
+      </i>
+     </a>
+    </div>
+   </section>
+  </main>
+  <script>
+   const menuBtn = document.getElementById('menu-btn');
+   const mobileMenu = document.getElementById('mobile-menu');
+   menuBtn.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+   });
+  </script>
+ </body>
+  </html>
+  
